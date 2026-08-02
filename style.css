@@ -1,0 +1,422 @@
+/* Estilos Generales - Tema Celeste, Azul y Femenino (Optimizado para PC y Móviles) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+    /* Corrección para que los botones de navegación no oculten los títulos debajo de la barra fija */
+    scroll-padding-top: 95px;
+}
+
+body {
+    background: linear-gradient(135deg, #e0f2fe 0%, #bae6fd 50%, #7dd3fc 100%);
+    color: #0f172a;
+    min-height: 100vh;
+    overflow-x: hidden;
+    position: relative;
+}
+
+#electricCanvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 9999;
+}
+
+/* Barra de Navegación Superior */
+.nav-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(12px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 4%;
+    box-shadow: 0 4px 20px rgba(14, 165, 233, 0.15);
+    z-index: 1000;
+}
+
+.logo-text {
+    font-weight: 700;
+    font-size: 1.1rem;
+    background: linear-gradient(45deg, #0284c7, #1d4ed8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.nav-buttons {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.nav-btn {
+    text-decoration: none;
+    color: #1e3a8a;
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 6px 14px;
+    border-radius: 20px;
+    background: rgba(186, 230, 253, 0.6);
+    transition: all 0.3s ease;
+    border: 1px solid rgba(2, 132, 199, 0.2);
+}
+
+.nav-btn:hover {
+    background: #0284c7;
+    color: #ffffff;
+    box-shadow: 0 0 15px rgba(2, 132, 199, 0.6);
+    transform: translateY(-2px);
+}
+
+/* Contenedor Principal */
+.main-container {
+    max-width: 1100px;
+    margin: 110px auto 40px auto;
+    padding: 0 20px;
+}
+
+.section {
+    margin-bottom: 40px;
+    padding: 35px;
+    background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(10px);
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(14, 165, 233, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.9);
+}
+
+.section-title {
+    font-size: 1.7rem;
+    color: #1e3a8a;
+    margin-bottom: 25px;
+    text-align: center;
+    font-weight: 700;
+}
+
+/* Carátula */
+.caratula-section {
+    text-align: center;
+    background: linear-gradient(135deg, rgba(224, 242, 254, 0.98), rgba(186, 230, 253, 0.92));
+    border: 2px solid rgba(2, 132, 199, 0.3);
+}
+
+.inst-logo-box {
+    margin-bottom: 12px;
+}
+
+.inst-logo {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+    border-radius: 50%;
+    box-shadow: 0 4px 12px rgba(2, 132, 199, 0.25);
+    background: #fff;
+    padding: 4px;
+}
+
+.inst-title {
+    font-size: 1.05rem;
+    color: #0284c7;
+    font-weight: 600;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.main-title {
+    font-size: 2.1rem;
+    color: #1e3a8a;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.subtitle {
+    font-size: 1.05rem;
+    color: #475569;
+    margin-bottom: 20px;
+}
+
+.student-card {
+    background: rgba(255, 255, 255, 0.95);
+    display: inline-block;
+    padding: 18px 35px;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(2, 132, 199, 0.1);
+    text-align: left;
+    margin-bottom: 18px;
+    border: 1px solid rgba(125, 211, 252, 0.5);
+}
+
+.student-card p {
+    font-size: 0.95rem;
+    color: #1e293b;
+    margin: 5px 0;
+}
+
+/* Tarjetas y Grid */
+.grid-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 22px;
+    border-radius: 18px;
+    box-shadow: 0 6px 20px rgba(14, 165, 233, 0.08);
+    transition: all 0.3s ease;
+    border: 1px solid rgba(14, 165, 233, 0.2);
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(14, 165, 233, 0.2);
+    border-color: #0284c7;
+}
+
+.card h3 {
+    color: #1e3a8a;
+    margin-bottom: 10px;
+    font-size: 1.15rem;
+}
+
+.card p {
+    color: #475569;
+    font-size: 0.92rem;
+    line-height: 1.6;
+}
+
+/* Imágenes con Zoom y Partículas */
+.card-img-wrapper, .center-img {
+    margin-top: 12px;
+    position: relative;
+    cursor: pointer;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.zoomable-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: transform 0.4s ease, filter 0.3s ease;
+}
+
+.card-img-wrapper:hover .zoomable-img, .center-img:hover .zoomable-img {
+    transform: scale(1.04);
+    filter: brightness(1.05);
+}
+
+.zoom-hint {
+    display: block;
+    text-align: center;
+    font-size: 0.75rem;
+    color: #0284c7;
+    margin-top: 5px;
+    font-weight: 600;
+}
+
+/* Contenido Detallado y Listas */
+.content-box {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 25px;
+    border-radius: 16px;
+    border: 1px solid rgba(14, 165, 233, 0.2);
+}
+
+.content-box p {
+    color: #334155;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+.highlight-text {
+    font-size: 1.05rem;
+    font-weight: 500;
+    color: #1e3a8a;
+    background: rgba(224, 242, 254, 0.6);
+    padding: 15px;
+    border-left: 4px solid #0284c7;
+    border-radius: 0 10px 10px 0;
+}
+
+.styled-list {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.styled-list li {
+    position: relative;
+    padding-left: 22px;
+    margin-bottom: 8px;
+    color: #334155;
+    font-size: 0.92rem;
+    line-height: 1.5;
+}
+
+.styled-list li::before {
+    content: "🔹";
+    position: absolute;
+    left: 0;
+    font-size: 0.8rem;
+    color: #0284c7;
+}
+
+.styled-ol {
+    padding-left: 20px;
+    color: #334155;
+}
+
+.styled-ol li {
+    margin-bottom: 8px;
+    font-size: 0.92rem;
+    line-height: 1.5;
+}
+
+.components-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.comp-badge {
+    background: linear-gradient(135deg, #f0f9ff, #e0f2fe);
+    border: 1px solid #7dd3fc;
+    padding: 8px 14px;
+    border-radius: 12px;
+    font-size: 0.88rem;
+    color: #0369a1;
+    font-weight: 500;
+}
+
+.mt-20 {
+    margin-top: 20px;
+}
+
+/* Video Responsive */
+.video-container {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%;
+    height: 0;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(14, 165, 233, 0.2);
+    border: 2px solid #7dd3fc;
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/* Modal Lightbox */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    padding-top: 60px;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(15, 23, 42, 0.9);
+    backdrop-filter: blur(8px);
+    text-align: center;
+}
+
+.modal-content {
+    margin: auto;
+    display: block;
+    max-width: 85%;
+    max-height: 75vh;
+    border-radius: 16px;
+    box-shadow: 0 0 30px rgba(56, 189, 248, 0.5);
+    animation: zoomModal 0.3s ease;
+}
+
+@keyframes zoomModal {
+    from { transform: scale(0.7); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+#modalCaption {
+    margin: 15px auto;
+    color: #bae6fd;
+    font-size: 1.05rem;
+    font-weight: 500;
+}
+
+.close-modal {
+    position: absolute;
+    top: 25px;
+    right: 35px;
+    color: #f1f5f9;
+    font-size: 38px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.close-modal:hover {
+    color: #38bdf8;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 22px;
+    background: rgba(15, 23, 42, 0.9);
+    color: #bae6fd;
+    font-size: 0.85rem;
+    backdrop-filter: blur(10px);
+    border-top: 1px solid rgba(56, 189, 248, 0.2);
+}
+
+/* Adaptabilidad para Teléfonos y Pantallas Pequeñas */
+@media (max-width: 768px) {
+    .nav-header {
+        flex-direction: column;
+        padding: 8px 10px;
+    }
+    .nav-buttons {
+        justify-content: center;
+        gap: 5px;
+        margin-top: 6px;
+    }
+    .nav-btn {
+        font-size: 0.73rem;
+        padding: 4px 8px;
+    }
+    .main-container {
+        margin-top: 130px;
+        padding: 0 10px;
+    }
+    .section {
+        padding: 20px;
+        margin-bottom: 25px;
+    }
+    .main-title {
+        font-size: 1.5rem;
+    }
+    .section-title {
+        font-size: 1.4rem;
+    }
+}

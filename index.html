@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio: Prototipo de Circuitos Eléctricos - Leidy Germania Orellana Sanchez</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Canvas para partículas eléctricas interactivas -->
+    <canvas id="electricCanvas"></canvas>
+
+    <!-- Barra de Navegación Superior -->
+    <header class="nav-header">
+        <div class="nav-logo">
+            <span class="logo-text">⚡ Leidy Orellana</span>
+        </div>
+        <nav class="nav-buttons">
+            <a href="#caratula" class="nav-btn">Carátula</a>
+            <a href="#objetivo" class="nav-btn">Objetivo</a>
+            <a href="#conceptos" class="nav-btn">Conceptos</a>
+            <a href="#tipos" class="nav-btn">Circuitos</a>
+            <a href="#actividades" class="nav-btn">Actividad</a>
+            <a href="#video" class="nav-btn">Video</a>
+        </nav>
+    </header>
+
+    <main class="main-container">
+
+        <!-- SECCIÓN 1: CARÁTULA -->
+        <section id="caratula" class="section caratula-section">
+            <div class="caratula-content">
+                <div class="inst-logo-box">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbFqQuORJhdVCGHpQr7yN6OT-iblvARywRM2IZUDqOpJRKYdvi04j-1uo&s=10" alt="Logo Institucional Carmen Mora de Encalada" class="inst-logo">
+                </div>
+                <h2 class="inst-title">Unidad Educativa Carmen Mora de Encalada</h2>
+                <h1 class="main-title">Prototipo de Circuitos Eléctricos</h1>
+                <p class="subtitle">Portafolio Académico Interactivo</p>
+
+                <div class="student-card">
+                    <p><strong>Estudiante:</strong> Leidy Germania Orellana Sanchez</p>
+                    <p><strong>Curso / Paralelo:</strong> 2do de Informática B</p>
+                    <p><strong>Docente:</strong> Patricio Medina</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 2: OBJETIVO DE APRENDIZAJE -->
+        <section id="objetivo" class="section">
+            <h2 class="section-title">🎯 Objetivo de Aprendizaje</h2>
+            <div class="content-box">
+                <p class="highlight-text">
+                    Diseñar y construir un prototipo básico de circuito eléctrico, identificando sus componentes, tipos de conexión y funcionamiento, para desarrollar habilidades de análisis y aplicación de principios eléctricos fundamentales.
+                </p>
+                <div class="center-img">
+                    <img src="https://m.media-amazon.com/images/I/81IJk1A1LLL.jpg" alt="Ingeniería y Circuitos" class="zoomable-img">
+                    <span class="zoom-hint">🔍 Haz clic para ampliar + Activar chispas eléctricas</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 3: CONCEPTOS BÁSICOS -->
+        <section id="conceptos" class="section">
+            <h2 class="section-title">💡 Conceptos Básicos y Prototipado</h2>
+            <div class="grid-cards">
+                <div class="card interactive-card">
+                    <h3>¿Qué es un prototipo?</h3>
+                    <p>Es un modelo funcional inicial o de prueba de un producto, sistema o idea[cite: 1]. Permite verificar su correcto funcionamiento y realizar ajustes antes de la fabricación final.</p>
+                    <div class="card-img-wrapper">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRs569j2ok0LNBkJoZMg5kI-MCbAf2F3cNwP6QTljln3QR4Wfh6qkW6VVt&s=10" alt="Prototipado en electrónica" class="zoomable-img">
+                        <span class="zoom-hint">🔍 Clic para ampliar</span>
+                    </div>
+                </div>
+                <div class="card interactive-card">
+                    <h3>Ejemplo Práctico</h3>
+                    <p>Si un equipo quiere crear una lámpara automática que se encienda cuando oscurece, primero puede construir un prototipo con una batería, un LED, un sensor de luz y algunos cables. Esto permite verificar su funcionamiento y hacer mejoras.</p>
+                    <div class="card-img-wrapper">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtHLBzaeJ1RjYiCLnSMEhJOgyHReQSWaGXEFGUgtgob7g5y9vhB-v6-50&s=10" alt="Ejemplo práctico de circuito" class="zoomable-img">
+                        <span class="zoom-hint">🔍 Clic para ampliar</span>
+                    </div>
+                </div>
+                <div class="card interactive-card">
+                    <h3>Partes del Circuito</h3>
+                    <ul class="styled-list">
+                        <li><strong>Generador:</strong> Suministra la energía eléctrica.</li>
+                        <li><strong>Conductor:</strong> Transporta la corriente.</li>
+                        <li><strong>Receptor:</strong> Utiliza la energía (ej. bombilla o LED).</li>
+                        <li><strong>Interruptor:</strong> Controla el paso de energía.</li>
+                        <li><strong>Fusible:</strong> Elemento de protección.</li>
+                    </ul>
+                    <div class="card-img-wrapper">
+                        <img src="https://image.slidesharecdn.com/electricidad-210501155558/75/Electricidad-Circuito-y-magnitudes-3-2048.jpg" alt="Componentes de un circuito" class="zoomable-img">
+                        <span class="zoom-hint">🔍 Clic para ampliar</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 4: TIPOS DE CIRCUITOS -->
+        <section id="tipos" class="section">
+            <h2 class="section-title">⚡ Tipos de Circuitos Eléctricos</h2>
+            <div class="grid-cards">
+                <div class="card interactive-card">
+                    <h3>1. Circuito en Serie</h3>
+                    <ul class="styled-list">
+                        <li>Los componentes están conectados uno tras otro.</li>
+                        <li>La corriente tiene un solo camino para circular.</li>
+                        <li>Si un componente deja de funcionar, todo el circuito se interrumpe.</li>
+                    </ul>
+                </div>
+                <div class="card interactive-card">
+                    <h3>2. Circuito en Paralelo</h3>
+                    <ul class="styled-list">
+                        <li>Los componentes están conectados en diferentes ramas.</li>
+                        <li>La corriente tiene varios caminos para circular.</li>
+                        <li>Si un componente falla, los demás continúan funcionando.</li>
+                    </ul>
+                </div>
+                <div class="card interactive-card">
+                    <h3>3. Circuito Mixto</h3>
+                    <ul class="styled-list">
+                        <li>Combina conexiones tanto en serie como en paralelo.</li>
+                        <li>Es muy utilizado en instalaciones eléctricas y equipos electrónicos avanzados.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 5: ACTIVIDAD Y EXPOSICIÓN -->
+        <section id="actividades" class="section">
+            <h2 class="section-title">🛠️ Actividad y Exposición del Circuito</h2>
+            <div class="content-box">
+                <h3>Demostración Práctica (En Parejas)[cite: 1]</h3>
+                <p>Los estudiantes construyen el circuito armado utilizando los componentes fundamentales:</p>
+                <div class="components-grid">
+                    <div class="comp-badge">🔌 Protoboard</div>
+                    <div class="comp-badge">💡 Diodo LED</div>
+                    <div class="comp-badge">⚡ Resistencia</div>
+                    <div class="comp-badge">🔋 Fuente de Alimentación</div>
+                    <div class="comp-badge">🔗 Cables de Conexión</div>
+                </div>
+
+                <h3 class="mt-20">Preguntas de Reflexión y Análisis:</h3>
+                <ol class="styled-ol">
+                    <li>¿Qué componente fue indispensable para que funcionara el circuito?</li>
+                    <li>¿Qué errores encontraron durante el armado?</li>
+                    <li>¿En qué proyectos de informática podrían utilizar estos circuitos?</li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 6: VIDEO EXPLICATIVO -->
+        <section id="video" class="section">
+            <h2 class="section-title">🎥 Video Explicativo del Tema</h2>
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/7ngAlH9gzOI" title="Video explicativo de circuitos" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Modal Lightbox -->
+    <div id="imageModal" class="modal">
+        <span class="close-modal">&times;</span>
+        <img class="modal-content" id="imgExpanded">
+        <div id="modalCaption"></div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>✨ Portafolio Académico de Leidy Germania Orellana Sanchez | Unidad Educativa Carmen Mora de Encalada 💙</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
